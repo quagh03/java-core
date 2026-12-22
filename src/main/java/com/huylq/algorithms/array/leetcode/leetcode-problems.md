@@ -1,34 +1,34 @@
 # Java Array — LeetCode Problem Collection
 ## Level 1: Beginner (Easy)
-Two Sum — #1
+- [x] Two Sum — #1
 
-Remove Duplicates from Sorted Array — #26
+- [x] Remove Duplicates from Sorted Array — #26
 
-Remove Element — #27
+- [ ] Remove Element — #27
 
-Search Insert Position — #35
+- [ ] Search Insert Position — #35
 
-Plus One — #66
+- [ ] Plus One — #66
 
-Merge Sorted Array — #88
+- [ ] Merge Sorted Array — #88
 
-Best Time to Buy and Sell Stock — #121
+- [ ] Best Time to Buy and Sell Stock — #121
 
-Contains Duplicate — #217
+- [ ] Contains Duplicate — #217
 
-Missing Number — #268
+- [ ] Missing Number — #268
 
-Move Zeroes — #283
+- [ ] Move Zeroes — #283
 
-Find Pivot Index — #724
+- [ ] Find Pivot Index — #724
 
-Third Maximum Number — #414
+- [ ] Third Maximum Number — #414
 
-Height Checker — #1051
+- [ ] Height Checker — #1051
 
-Squares of a Sorted Array — #977
+- [ ] Squares of a Sorted Array — #977
 
-Replace Elements with Greatest Element on Right Side — #1299
+- [ ] Replace Elements with Greatest Element on Right Side — #1299
 
 ## Level 2: Intermediate (Medium)
 Maximum Subarray — #53
