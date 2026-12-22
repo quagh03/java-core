@@ -4,7 +4,7 @@
 
 - [x] Remove Duplicates from Sorted Array — #26
 
-- [ ] Remove Element — #27
+- [x] Remove Element — #27
 
 - [ ] Search Insert Position — #35
 
