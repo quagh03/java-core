@@ -6,7 +6,7 @@
 
 - [x] Remove Element — #27
 
-- [ ] Search Insert Position — #35
+- [x] Search Insert Position — #35
 
 - [ ] Plus One — #66
 
